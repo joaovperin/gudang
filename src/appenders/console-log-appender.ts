@@ -1,4 +1,5 @@
-import { DefaultLogFormatter, LogFormatter } from "..";
+import DefaultLogFormatter from "../formatters/default-log-formatter";
+import type LogFormatter from "../interfaces/log-formatter";
 import LogLevel from "../log-level";
 import LogLine from "../log-line";
 import AbstractLogAppender from "./abstract-log-appender";

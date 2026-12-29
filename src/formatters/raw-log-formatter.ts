@@ -1,4 +1,4 @@
-import { LogLine } from "..";
+import type LogLine from "../log-line";
 import LogFormatter from "../interfaces/log-formatter";
 
 /**

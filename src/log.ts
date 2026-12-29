@@ -1,4 +1,4 @@
-import { ConsoleLogAppender } from ".";
+import ConsoleLogAppender from "./appenders/console-log-appender";
 import LogAppender from "./interfaces/log-appender";
 import LogLevel from "./log-level";
 import LogLine from "./log-line";

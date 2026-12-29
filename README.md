@@ -2,6 +2,21 @@
 
 A simple and lightweight javascript Log service.
 
+### Browser and Node.js
+
+In a browser app, import the logger from the package root.
+
+```typescript
+import { Log, LogLevel } from "gudangjs";
+
+Log.level = LogLevel.INFO;
+Log.info("Ready");
+```
+
+Vite and other bundlers that support the package `browser` field select a browser entry with console logging, formatters and custom appenders. This entry requires no Node.js polyfills.
+
+Node.js also exports `FileSystemLogAppender` and `RotatingFileSystemLogAppender` from the package root. In Electron, write files from the main process and forward renderer logs over IPC.
+
 ### How to get started?
 
 Just import Log class, add some appenders at the start of your application, and then use it freely :)
